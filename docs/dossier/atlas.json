@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "repository": "jumpstartscaling/caw",
+  "repository_id": 1183373833,
+  "revision": "5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+  "scope": "Pinned repository source and inventory",
+  "owner": null,
+  "authority_state": "none",
+  "deployment_verified": false,
+  "atlas": [
+    {
+      "id": "op.1",
+      "kind": "operation",
+      "name": "Load an article and related reading",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    },
+    {
+      "id": "asset",
+      "kind": "subsystem",
+      "name": "Assets and data",
+      "purpose": "The ledger classifies 12 paths under assets and data at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 12
+    },
+    {
+      "id": "cfg",
+      "kind": "subsystem",
+      "name": "Project and build definitions",
+      "purpose": "The ledger classifies 5 paths under project and build definitions at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 5
+    },
+    {
+      "id": "doc",
+      "kind": "subsystem",
+      "name": "Documentation",
+      "purpose": "The ledger classifies 9 paths under documentation at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 9
+    },
+    {
+      "id": "other",
+      "kind": "subsystem",
+      "name": "Other tracked objects",
+      "purpose": "The ledger classifies 10 paths under other tracked objects at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 10
+    },
+    {
+      "id": "src",
+      "kind": "subsystem",
+      "name": "Implementation files",
+      "purpose": "The ledger classifies 83 paths under implementation files at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 83
+    },
+    {
+      "id": "test",
+      "kind": "subsystem",
+      "name": "Checks and examples",
+      "purpose": "The ledger classifies 1 paths under checks and examples at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 1
+    },
+    {
+      "id": "trace1",
+      "kind": "subsystem",
+      "name": "server/index.mjs",
+      "purpose": "Use the article slug to fetch the article, then look up related reading and navigation links.",
+      "owner": "Pending review",
+      "entry": "server/index.mjs",
+      "callers": "Caller identity unverified",
+      "dependencies": "Pinned source evidence",
+      "outputs": "See operation records",
+      "trace": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "path_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e.tree",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/caw/tree/5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+      "claim": "The checked tree contains 121 tracked paths."
+    },
+    {
+      "id": "e.commit",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/caw/commit/5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+      "claim": "The pinned commit names tree 3e8c2801c9f09c502538022a5a16b051353c69f0."
+    },
+    {
+      "id": "e.inventory",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/caw/tree/5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+      "claim": "The coverage ledger groups all 121 tracked paths by subsystem at this revision."
+    },
+    {
+      "id": "e.1.code",
+      "kind": "source",
+      "repository": "jumpstartscaling/caw",
+      "revision": "5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+      "path": "server/index.mjs",
+      "start_line": 161,
+      "end_line": 161,
+      "anchor": "getArticle(req.params.slug)",
+      "url": "https://github.com/jumpstartscaling/caw/blob/5381f285c06ebc8285e1e50ded70d3dbe05dba28/server/index.mjs#L161-L161"
+    },
+    {
+      "id": "e.1.machine",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/caw/blob/5381f285c06ebc8285e1e50ded70d3dbe05dba28/server/index.mjs#L167",
+      "claim": "The related-article lookup passes the slug, category and a limit of three. Navigation uses the article slug.",
+      "basis": "Pinned source or its documentation"
+    },
+    {
+      "id": "e.1.human",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/caw/blob/5381f285c06ebc8285e1e50ded70d3dbe05dba28/server/index.mjs#L168",
+      "claim": "Use the article slug to fetch the article, then look up related reading and navigation links.",
+      "basis": "Pinned source or its documentation"
+    }
+  ],
+  "relations": [
+    {
+      "id": "link.1",
+      "from": "trace1",
+      "to": "op.1",
+      "predicate": "CONTAINS",
+      "claim": "Load an article and related reading",
+      "scope": "jumpstartscaling/caw@5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+      "limitation": "Pinned source only. Runtime unverified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "truth_class": "declared",
+      "authority_state": "none",
+      "harris_anchor_lane": "code-harris",
+      "source_revision": "5381f285c06ebc8285e1e50ded70d3dbe05dba28"
+    }
+  ],
+  "findings": [],
+  "boundaries": [
+    {
+      "source": "trace1",
+      "target": "Owner runtime or consuming service",
+      "contract": "The related-article lookup passes the slug, category and a limit of three. Navigation uses the article slug.",
+      "gap": "The source establishes a candidate operation. Its running consumer and revision have not been verified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    }
+  ],
+  "lineage": [],
+  "source_review": {
+    "repository_id": 1183373833,
+    "repository": "jumpstartscaling/caw",
+    "revision": "5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+    "tree": "3e8c2801c9f09c502538022a5a16b051353c69f0",
+    "source": "https://github.com/jumpstartscaling/caw/tree/5381f285c06ebc8285e1e50ded70d3dbe05dba28",
+    "tracked_paths": 121,
+    "operations": [
+      {
+        "operation": "Load an article and related reading",
+        "source": "https://github.com/jumpstartscaling/caw/blob/5381f285c06ebc8285e1e50ded70d3dbe05dba28/server/index.mjs#L161-L161",
+        "folder": "https://github.com/jumpstartscaling/caw/tree/5381f285c06ebc8285e1e50ded70d3dbe05dba28/server",
+        "line": 161
+      }
+    ],
+    "skills": [
+      "Repository identification",
+      "Git tree reconciliation",
+      "Dossier verification",
+      "Exact-line source review",
+      "Harris evidence tracing"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Python 3",
+      "nl",
+      "sed"
+    ],
+    "commands": [
+      {
+        "purpose": "Confirm the reviewed tree",
+        "command": "git rev-parse 5381f285c06ebc8285e1e50ded70d3dbe05dba28^{tree}"
+      },
+      {
+        "purpose": "Count tracked entries",
+        "command": "git ls-tree -r -z --name-only 5381f285c06ebc8285e1e50ded70d3dbe05dba28 | python3 -c \"import sys; print(sys.stdin.buffer.read().count(bytes([0])))\""
+      },
+      {
+        "purpose": "Read load an article and related reading",
+        "command": "git show 5381f285c06ebc8285e1e50ded70d3dbe05dba28:server/index.mjs | nl -ba | sed -n '159,163p'"
+      },
+      {
+        "purpose": "Check the dossier JSON",
+        "command": "python3 -m json.tool docs/dossier/atlas.json >/dev/null && python3 -m json.tool docs/dossier/coverage.json >/dev/null"
+      }
+    ],
+    "usage": "source review",
+    "deployment_verified": false
+  }
+}
